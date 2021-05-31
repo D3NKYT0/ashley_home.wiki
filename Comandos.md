@@ -320,7 +320,7 @@ O horário do boss é:
 Esse comando é usado para você ver as receitas dos itens para criar.
 
 ### `ash craft <item>`
-Esse comando é usado para você criar itens. Para ver os itens disponíveis para criação, use o [ash recipe](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-recipe-page)
+Esse comando é usado para você criar itens. Para ver os itens disponíveis para criação, use o [ash recipe](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-recipe-page).
 
 ### `ash shop`
 Esse comando é a lojinha da Ashley, compre itens e crafts que você ainda não conseguiu pegar em outros comandos.
