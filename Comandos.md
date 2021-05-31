@@ -389,8 +389,9 @@ Esse comando é usado para a troca de itens com alguém da sua escolha.
 Esse comando é usado para tirar o selamento de itens.
 > Os itens principais que precisam para tirar o selamento são: 1 Melted Artifact ([ash derreter](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-derreter)) e 2 Stones unsealed. ([ash stone](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-stone-123))
 
-### `ash mine [1-9]`
+### `ash mine 👑[1-9]`
 Esse comando é usado para você minerar pedras preciosas.
+> _OBS: A opção de escolher quantas vezes minerar, só estar disponível para vip member._
 
 ### `ash merge <item>`
 Esse comando é usado para você fundir seus itens.
