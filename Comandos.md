@@ -269,6 +269,7 @@ Esse comando é usado para converter as Pedras (![ethernyagold]|![ethernyaroxa]|
 
 ### `ash loteria`
 Esse comando é o sistema de loteria da Ashley, com quina, loto-fácil, loto-mania, dupla-sena e mega-sena.
+> _OBS: A loteria ocorre todas vezes ás 20:00 Horas (Horário de Brasilia)_
 
 ### `ash acumulado`
 Esse comando é usado para ver o total acumulado na loteria da Ashley.
@@ -394,6 +395,9 @@ Esse comando é usado para você minerar pedras preciosas.
 ### `ash merge <item>`
 Esse comando é usado para você fundir seus itens.
 > Você precisa de 3 itens do mesmo para conseguir fundir.
+
+### `ash converter <item>`
+Esse comando é usado para converter um item selado para outro.
 
 ### `ash merchant`
 Esse comando é a loja dos próprios usuários para vender seus equipamentos e itens.
