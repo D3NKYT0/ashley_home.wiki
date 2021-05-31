@@ -145,7 +145,7 @@ Tente adivinhar a carta de Yu-gi-oh.
 ### `ash charada`
 Tenta adivinha a resposta da charada.
 
-### `ash coin`
+### `ash hot`
 Jogue um cara ou coroa com a Ashley.
 
 ### `ash match <menção|ID>`
@@ -163,9 +163,25 @@ Escolha pedra, papel ou tesoura e torça pela sua sorte.
 ### `ash pokemon`
 Tente adivinhar o pokemon escolhido pela Ashley.
 
-### `ash roll <numero de dados> <número>`
+### `ash roll <numero de dados>d<número>`
 Esse comando é usado para você rolar um dado.
 ***
+
+# 🖼️ Comandos Image
+### `ash facebook <mensagem>`
+Esse comando é usado para a Ashley fazer uma "postagem" no facebook.
+
+### `ash instagram <mensagem>`
+Esse comando é usado para a Ashley fazer uma "postagem" no instagram.
+
+### `ash reflect`
+Esse comando é usado para a Ashley mandar uma frase reflexiva.
+
+### `ash twitter <mensagem>`
+Esse comando é usado para a Ashley fazer uma "postagem" no Twitter.
+
+### `ash whatsapp <mensagem>`
+Esse comando é usado para mandar uma mensagem no zap zap com a Ashley.
 
 # 👥 Comandos Guild
 ### `ash emojis`
@@ -346,7 +362,7 @@ Esse comando retira todos os equipamentos equipados em seu personagem.
 ### `ash enchant`
 Esse comando é usado para mostrar os encantamentos nas suas habilidades.
 
-### `ash enchant add <número da skill> <encantamento>`
+### `ash enchant add <número da skill> [encantamento]`
 Esse comando é usado para encantar as habilidades.
 
 ### `ash ena <armadura> <encantamento>`
