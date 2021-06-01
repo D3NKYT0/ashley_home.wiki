@@ -318,6 +318,7 @@ Esse comando é usado para você ativar/desativar imagens e gifs do ash batalha.
 
 ### `ash wave`
 Esse comando é usado para você batalhar com vários monstros poderosos, um após o outro. Eai, será que aguenta ?
+> _OBS: Para usar o `ash wave`, você precisa ter level 26 para cima, para verificar seu level é só usar o comando [ash skill](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-skill-mencao)._
 
 ### `ash pvp`
 Esse comando é usado para você batalhar com alguém da sua escolha.
@@ -331,6 +332,9 @@ O horário do boss é:
 * 15:00 Horas (HORÁRIO DE BRASILIA)
 * 18:00 Horas (HORÁRIO DE BRASILIA)
 * 22:00 Horas (HORÁRIO DE BRASILIA)
+
+### `ash skill [menção]`
+Esse comando é usado para você ver seu status e o seu level no RPG.
 
 ### `ash recipe [page]`
 Esse comando é usado para você ver as receitas dos itens para criar.
