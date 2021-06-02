@@ -98,7 +98,7 @@ Esse comando faz um feedback direto para os desenvolvedores da Ashley.
 ### `ash ascii <mensagem>`
 Esse comando é usado para você converte uma mensagem para um texto ascii.
 
-### `ash dançar <menção|ID>`
+### `ash dance <menção|ID>`
 Esse comando é usado para você dançar com alguém da sua escolha.
 
 ### `ash gif <palavra chave>`
@@ -107,7 +107,7 @@ Esse comando é usado para você pesquisar gifs.
 ### `ash gossip <mensagem>`
 Esse comando é usado para você contar algo e em 5 segundos a mensagem ser apagada.
 
-### `ash dance <menção|ID>`
+### `ash hug <menção|ID>`
 Esse comando é usado para você abraçar alguém que você deseja.
 
 ### `ash kick <menção|ID>`
