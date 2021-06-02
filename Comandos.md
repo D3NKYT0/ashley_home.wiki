@@ -336,6 +336,19 @@ O horário do boss é:
 ### `ash skill [menção]`
 Esse comando é usado para você ver seu status e o seu level no RPG.
 
+### `ash skill add <atributo>`
+Esse comando é usado para você adicionar pontos de habilidades ao seus atributos.
+> Os atributos são:
+> * ATK - O ATK é somado ao seu dano de Skill e ao dano critico
+> * DEX - O DEX aumenta sua chance de esquiva.
+> * ACC - O ACC aumenta sua chance de acerto da Skill.
+> * CON - O CON aumenta seu HP e sua MANA total.
+> * LUK - LUK aumenta a chance de efeito da Skill e a chance de critico.
+
+### `ash skill reset`
+Esse comando é usado para resetar todos os seus atributos.
+> _OBS: Você não perde os seus pontos de habilidades._ 
+
 ### `ash recipe [page]`
 Esse comando é usado para você ver as receitas dos itens para criar.
 
