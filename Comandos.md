@@ -228,6 +228,19 @@ Esse comando é usado para você pedir a pessoa com quem está casada em divórc
 ### `ash transfer`
 Esse comando é usado para transferir sua conta na Ashley para outro servidor.
 
+### `ash chest`
+Esse comando é usado para você abrir os seus baús de casamento.
+
+### `ash discover [Quantidade] <item>`
+Esse comando é usado para você descobrir suas marrys.
+> Essas são as seguintes marrys existentes:
+> * marry blue
+> * marry green
+> * marry orange
+> * marry pink
+> 
+> _OBS: As marrys você consegue abrindo baús de casamento._
+
 ### `ash ia`
 Esse comando é usado para ativar/desativar a sua interação com a IA da Ashley.
 
@@ -396,6 +409,10 @@ Esse comando é usado para você comprar uma box.
 
 ### `ash box booster [0-5]`
 Esse comando é usado para você esvaziar sua box.
+
+### `ash key [Quantidade]`
+Esse comando é usado para você abrir suas keys boss.
+> _OBS: Para conseguir as keys boss, você precisa pelo menos tentar matar o boss.
 
 _Notas_
 > Quando sua box é zerada, você ganha um item extra.
