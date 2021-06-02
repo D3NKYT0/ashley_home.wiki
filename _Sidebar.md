@@ -1,4 +1,4 @@
-# [Wiki da Ashley](https://github.com/Ashley-Lab/ashley_home/wiki)
+# [Wiki da Ashley](https://github.com/Ashley-Lab/ashley_home/wiki) <img align="right" src="https://i.imgur.com/ca7W1xt.gif" style="border:20px solid;border-radius:50px;" height="30" width="30">
 
 ## ℹ [Sobre a Ashley](https://github.com/Ashley-Lab/ashley_home/wiki/Sobre)
 ## 📓 [Iniciando na Ashley](https://github.com/Ashley-Lab/ashley_home/wiki/Iniciando-na-Ashley)
