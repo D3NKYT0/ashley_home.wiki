@@ -7,7 +7,7 @@ _Ao adquirir o Vip Member, você receberá os seguintes privilegios:_
 > * Você terá 1.5x de XP no comando [ash battle](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-batalha).  
 > * Drop de loot do comando [ash battle](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-batalha) maior.
 > * Opção de maior mineração no comando [ash mine](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-mine-1-9) de "1 ao 9".  
-> * Você terá a opção de colocar uma quantidade maior de booster no comando [ash booster](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box-booster-0-5) de "1 a 5" para "1 a 20".     
+> * Você terá a opção de colocar uma quantidade maior de booster no comando [ash box booster](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box-booster-0-5) de "1 a 5" para "1 a 20".     
 > * Você poderá abrir presentes do servidor sem precisar do código do giftcard no comando [ash open](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-open).
 > * Você receberá fragmentos extras de Blessed Ethernyas no comando [ash adfly](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-adfly-bollash).    
 > * Comandos vips exclusivos ([ash blowjob] e [ash ia])  
