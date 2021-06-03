@@ -210,7 +210,7 @@ Esse comando é usado para mostrar todos os subcomandos de guild na Ashley.
 ### `userinfo [menção|ID]`
 Esse comando é usado para mostras as informações sobre um membro.
 
-### `ash blowjob <menção|ID>`
+### 👑 `ash blowjob <menção|ID>`
 Esse comando é usado para umas coisinhas ai... ( ͡° ͜ʖ ͡°)
 
 ### `ash profile [menção|ID]`
@@ -241,7 +241,7 @@ Esse comando é usado para você descobrir suas marrys.
 > 
 > _OBS: As marrys você consegue abrindo baús de casamento._
 
-### `ash ia`
+### 👑 `ash ia`
 Esse comando é usado para ativar/desativar a sua interação com a IA da Ashley.
 
 ### `ash user_verify`
