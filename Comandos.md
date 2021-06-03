@@ -11,7 +11,7 @@ A seguir está todos os comandos que a Ashley possui atualmente.
 
 # 🔧 Comandos **Admin**
 ### 💎 `ash anuncio <anuncio>`
-Anuncia um texto na Ashley
+Esse comando é usado para anunciar um texto na Ashley.  
 _OBS: seu texto será analisado por um dos desenvolvedores por questões de segurança._
 
 ### `ash locker [on|off]`
