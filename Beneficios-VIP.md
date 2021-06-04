@@ -29,7 +29,7 @@ _Ao adquirir o Vip Guild, o seu servidor receberá os seguintes privilégios:_
 
 [ash blowjob]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-blowjob-men%C3%A7%C3%A3oid
 [ash ia]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#-ash-ia
-[ash daily vip]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos/_edit#-ash-daily-vip
+[ash daily vip]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#-ash-daily-vip
 [ethernyagold]: https://i.imgur.com/h5HLn2P.png
 [ethernyaroxa]: https://i.imgur.com/WQkLGtr.png
 [ethernyasilver]: https://i.imgur.com/HSS7rti.png
