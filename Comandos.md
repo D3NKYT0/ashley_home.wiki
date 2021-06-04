@@ -275,7 +275,7 @@ Esse comando é usado para você tirar a sorte para conseguir um artefato.
 * 2 - 75 Ethernyas Roxas ![ethernyaroxa]
 * 3 - 25 Ethernyas Pretas ![ethernyasilver]
 
-_Upgrade Chance VIP_: de 0 a 100 para aumentar as chances de conseguir um artefato.
+_Upgrade Chance VIP_: de 1 a 100 para aumentar as chances de conseguir um artefato.
 
 ### `ash stone <1|2|3>`
 Esse comando é usado para você tirar a sorte para conseguir a `stone unsealed`.
@@ -406,7 +406,7 @@ Esse comando é usado para você ver o status da sua box ativa.
 ### `ash box buy`
 Esse comando é usado para você comprar uma box.
 
-### `ash box booster [0-5]`
+### `ash box booster [1-5]`
 Esse comando é usado para você esvaziar sua box.
 
 ### `ash key [Quantidade]`
