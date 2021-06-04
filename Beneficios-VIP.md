@@ -4,13 +4,13 @@ _OBS: A lista de benefícios tanto no Vip Member e no Vip Guild pode ser alterad
 ***
 # Vip Member
 _Ao adquirir o Vip Member, você receberá os seguintes privilegios:_
-> * Você terá 1.5x de XP no comando [ash battle](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-batalha).  
+> * Você terá 2x de XP no comando [ash battle](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-batalha).  
 > * Drop de loot do comando [ash battle](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-batalha) maior.
 > * Opção de maior mineração no comando [ash mine](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-mine-1-9) de "1 ao 9".  
 > * Você terá a opção de colocar uma quantidade maior de booster no comando [ash box booster](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-box-booster-0-5) de "1 a 5" para "1 a 20".     
 > * Você poderá abrir presentes do servidor sem precisar do código do giftcard no comando [ash open](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-open).
 > * Você receberá fragmentos extras de Blessed Ethernyas no comando [ash adfly](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-adfly-bollash).    
-> * Comandos vips exclusivos ([ash blowjob] e [ash ia])  
+> * Comandos vips exclusivos ([ash blowjob], [ash ia], [ash daily vip])  
 > * Você ganhará um background exclusivo no comando [ash rank](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-rank).
 > * Você vai conseguir ter uma interação com a Inteligência Artificial Exclusiva da Ashley usando o comando [ash ia](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-ia).
 > * Você poderá dizer a chance de 1 a 100 no drop de artefato no comando [ash ticket](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-ticket-123-upgrade-chance).  
@@ -29,6 +29,7 @@ _Ao adquirir o Vip Guild, o seu servidor receberá os seguintes privilégios:_
 
 [ash blowjob]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-blowjob-men%C3%A7%C3%A3oid
 [ash ia]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#-ash-ia
+[ash daily vip]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos/_edit#-ash-daily-vip
 [ethernyagold]: https://i.imgur.com/h5HLn2P.png
 [ethernyaroxa]: https://i.imgur.com/WQkLGtr.png
 [ethernyasilver]: https://i.imgur.com/HSS7rti.png
