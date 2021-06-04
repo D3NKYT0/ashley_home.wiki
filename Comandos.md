@@ -10,10 +10,6 @@ A seguir está todos os comandos que a Ashley possui atualmente.
 
 
 # 🔧 Comandos **Admin**
-### 💎 `ash anuncio <anuncio>`
-Esse comando é usado para anunciar um texto na Ashley.  
-_OBS: seu texto será analisado por um dos desenvolvedores por questões de segurança._
-
 ### `ash locker [on|off]`
 Esse comando bloqueia a Ashley de usar comandos em determinados canais, usando o sistema de lista branca e lista negra.
 * ash channel (troca de listra negra e branca)
@@ -210,9 +206,6 @@ Esse comando é usado para mostrar todos os subcomandos de guild na Ashley.
 ### `userinfo [menção|ID]`
 Esse comando é usado para mostras as informações sobre um membro.
 
-### 👑 `ash blowjob <menção|ID>`
-Esse comando é usado para umas coisinhas ai... ( ͡° ͜ʖ ͡°)
-
 ### `ash profile [menção|ID]`
 Esse comando é usado para ver seu perfil na Ashley.
 
@@ -258,6 +251,18 @@ Esse comando é usado para você resgatar os fragmentos de Blessed Ethernyas do 
 ### `ash carteira`
 Esse comando é usado para você ver a quantia de Ethernyas na sua conta.
 
+### `ash daily`
+Esse comando é usado para mostrar todos os subcomandos do daily.
+
+### `ash daily coin`
+Esse comando é usado para você recolher suas fichas diárias da Ashley.
+
+### `ash daily energy`
+Esse comando é usado para você recolher suas energys diárias na Ashley.
+
+### `ash daily work`
+Esse comando é usado para você recolher suas Ethernyas diárias na Ashley.
+
 ### `ash pagar <menção|ID> <Quantidade>`
 Esse comando é usado para você transferir uma certa quantidade de Ethernyas para a pessoa que deseja.
 
@@ -289,12 +294,6 @@ Esse comando é usado para mostrar o total de Ethernyas na Ashley.
 
 ### `ash tesouro`
 Esse comando é usado para mostrar o total de Ethernyas no servidor.
-
-### 💎 `ash guild reward`
-Esse comando é usado para você resgatar uma quantia de Ethernyas do tesouro do servidor.
-
-### 💎 `ash guild convert`
-Esse comando é usado para converter as Pedras (![ethernyagold]|![ethernyaroxa]|![ethernyasilver]) do tesouro para Ethernyas.
 
 ### `ash loteria`
 Esse comando é o sistema de loteria da Ashley, com quina, loto-fácil, loto-mania, dupla-sena e mega-sena.
@@ -506,6 +505,22 @@ Esse comando é usado para comprar um vip member na Ashley.
 ### `ash vip guild`
 Esse comando é usado para comprar um vip guild na Ashley.
 > _OBS: Só funciona no Servidor oficial da Ashley._
+
+### 👑 `ash daily vip`
+Esse comando é usado para você recolher sua recompensa VIP diária na Ashley.
+
+### 💎 `ash anuncio <anuncio>`
+Esse comando é usado para anunciar um texto na Ashley.  
+_OBS: seu texto será analisado por um dos desenvolvedores por questões de segurança._
+
+### 💎 `ash guild reward`
+Esse comando é usado para você resgatar uma quantia de Ethernyas do tesouro do servidor.
+
+### 💎 `ash guild convert`
+Esse comando é usado para converter as Pedras (![ethernyagold]|![ethernyaroxa]|![ethernyasilver]) do tesouro para Ethernyas.
+
+### 👑 `ash blowjob <menção|ID>`
+Esse comando é usado para umas coisinhas ai... ( ͡° ͜ʖ ͡°)
 
 
 [ethernyagold]: https://i.imgur.com/h5HLn2P.png
