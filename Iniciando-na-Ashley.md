@@ -31,7 +31,7 @@ _Para se iniciar no RPG, você terá que usar o comando [ash rpg](https://github
 > * Batalhe contra os próprios usuários da Ashley, usando o [ash pvp](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-pvp).
 ***
 
-## Dúvidas Frequentes ❓
+## Dúvidas Frequentes no RPG ❓
 
 * Como faço para conseguir uma armadura ou arma para o meu personagem ?
 > Para conseguir armaduras, você poderá conseguir criando elas com o [ash craft](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-craft-item) e tirando o selamento delas com o [ash liberar](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-liberar-item-selado). As armas você consegue ao final de suas batalhas aleatoriamente, ou seja, tem chance de você conseguir uma arma após uma batalha com um monstro. Ou você pode conseguir comprando nas lojinhas de outros usuários usando o [ash merchant](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-merchant).
