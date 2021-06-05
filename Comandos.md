@@ -251,6 +251,14 @@ Esse comando é usado para você resgatar os fragmentos de Blessed Ethernyas do 
 ### `ash carteira`
 Esse comando é usado para você ver a quantia de Ethernyas na sua conta.
 
+### `ash carteira convert <quantidade> <moeda>`
+Esse comando é usado para converter seus fragmentos de Blessed Ethernyas para Blesseds ou Reais.
+
+### `ash shopping`
+Esse comando é usado para você ver os itens na loja com Blessed Ethernyas.
+* Para você poder comprar, você teria que usar `ash shopping <quantidade> <item>`.
+* Para você ir para uma certa página da loja, você teria que usar `ash shopping <page>`.
+
 ### `ash daily`
 Esse comando é usado para mostrar todos os subcomandos do daily.
 
@@ -369,6 +377,8 @@ Esse comando é usado para você criar itens. Para ver os itens disponíveis par
 
 ### `ash shop`
 Esse comando é a lojinha da Ashley, compre itens e crafts que você ainda não conseguiu pegar em outros comandos.
+* Para você poder comprar, você teria que usar `ash shop <quantidade> <item>`.
+* Para você ir para uma certa página da loja, você teria que usar `ash shop <page>`.
 
 ### `ash equip`
 Esse comando é usado para você ver os equipamentos equipados em seu personagem.
