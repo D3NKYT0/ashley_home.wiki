@@ -6,7 +6,7 @@ _Existem 2 formas de adquirir os fragmentos:_
 
 > **1°** - Usando o comando [ash adfly](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-adfly-bollash) onde se resgata o código utilizando o comando [ash adlink](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-adlink-c%C3%B3digo).  
 >   
-> **2°** -  Estando cadastrado em um servidor com Vip Guild, onde a cada comando usado na Ashley dentro do servidor, você tem a chance de dropar um fragmento.
+> **2°** -  Estando cadastrado em um servidor com Vip Guild, onde a cada comando usado na Ashley dentro do servidor, você tem a chance de dropar um fragmento.   
 > _OBS: Se você deseja trocar o servidor que você está cadastrado, use o comando [ash transfer](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-transfer)._
 
 ## Mas espera ai, esses fragmentos de Blessed Ethernyas tem algum tipo de valor ?
