@@ -1,0 +1,25 @@
+# O que é uma Blessed Ethernya <img src="https://i.imgur.com/pfE0KKa.png?1" style="border:20px solid;border-radius:50px;" height="30" width="30">?
+_Uma Blessed Ethernya é uma pedra lendária que foi usada por muito tempo como cunho dos mais altos reis de todas as províncias de Sonard. Ao juntar 1.000 fragmentos você obtêm ela._  
+## Mas como eu consigo esses tais fragmentos de Blessed Ethernya ?
+_Existem 2 formas de adquirir os fragmentos:_  
+> * Usando o comando [ash adfly](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-adfly-bollash) onde se resgata o código utilizando o comando [ash adlink](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-adlink-c%C3%B3digo).
+> * Estando cadastrado em um servidor com Vip Guild, onde a cada comando usado na Ashley dentro do servidor você tem a chance de dropar um fragmento.
+## Mas espera ai, essas Blessed Ethernyas tem algum tipo de valor ?
+_Claro que sim, a unidade da Blessed Ethernyas em seu inventário equivale a R$1.00 em dinheiro real !_
+## Uow, se vale dinheiro real, como eu posso sacar ?
+_Para você sacar, você precisa converter seus fragmentos em reais na Ashley usando o comando [ash carteira convert] e ter no minimo de R$5.00 para fazer o pedido de saque._  
+
+> **Formas de pagamento do saque**:  
+<img src="https://i.imgur.com/Q7XdHOn.png?1" style="border:20px solid;border-radius:50px;" height="25" width="25"> PIX  
+<img src="https://i.imgur.com/ajoIcGV.png" style="border:20px solid;border-radius:50px;" height="25" width="25"> Transferência Bancária ou Deposito.
+
+### Notas:   
+
+* _Para ver os seus reais ou seus fragmentos, use o comando [ash profile](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-profile-men%C3%A7%C3%A3oid)._  
+* _Para o saque, você precisará converter suas Blessed Ethernyas em fragmentos usando o comando [ash carteira convert]._
+* **Depois de converter os fragmentos, tanto para blessed ou reais, não terá como desconverter.**
+
+## e Tem outra coisa que eu possa fazer com essas Blessed Ethernyas ?
+Tem sim, você poderá comprar itens usando o comando [ash shopping](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-shopping).
+
+[ash carteira convert]: https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-carteira-convert-quantidade-moeda
