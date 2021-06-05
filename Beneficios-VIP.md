@@ -22,9 +22,9 @@ _Ao adquirir o Vip Guild, o seu servidor receberá os seguintes privilégios:_
 > * Será adicionado 15.000 Fragmentos de Blessed Ethernyas ao servidor, para os usuários irem resgatando ao usarem os comandos na Ashley.  
 _OBS: Quando acabar o Vip Guild, os fragmentos de Blessed Ethernyas restantes não resgatados, serão removidos._
 > * Os usuários do seu servidor não precisarão estar no servidor Oficial da Ashley para usufruir de alguns dos comandos.
-> * Você poderá colocar anúncios na Ashley usando o comando [ash anuncio](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#-ash-anuncio-anuncio).
+> * Você poderá colocar anúncios na Ashley usando o comando [ash anuncio](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#-ash-anuncio-anuncio) com um tempo de espera em 1 hora.
 > * Os usuários poderão sacar uma quantia de Ethernyas do tesouro do servidor usando o comando [ash guild reward](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#-ash-guild-reward).
-> * Os usuários poderão converter as pedras (![ethernyagold]|![ethernyaroxa]|![ethernyasilver]) para Ethernyas usando o comando [ash guild convert](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#-ash-guild-convert).   
+> * Os usuários poderão converter as pedras do servidor (![ethernyagold]|![ethernyaroxa]|![ethernyasilver]) para Ethernyas usando o comando [ash guild convert](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#-ash-guild-convert).   
 > _OBS: Para usar o comando `ash guild convert` precisa ter a permissão "Gerenciar Mensagens"._
 
 
