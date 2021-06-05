@@ -253,6 +253,9 @@ Esse comando é usado para você ver a quantia de Ethernyas na sua conta.
 
 ### `ash carteira convert <quantidade> <moeda>`
 Esse comando é usado para converter seus fragmentos de Blessed Ethernyas para Blesseds ou Reais.
+As moedas são:
+* Blessed Ethernyas - `ash carteira convert 1 blessed`, Converterá 1.000 fragmentos de Blessed Ethernya em uma Blessed Ethernya.
+* Reais - `ash carteira convert 1 real`, Converterá 1.000 fragmentos de Blessed Ethernya em **R$1.00**.
 > _OBS VIP: Ao converter os fragmentos de Blessed Ethernya, tanto para reais ou Blessed Ethernya, você receberá ambos._
 
 ### `ash shopping`
