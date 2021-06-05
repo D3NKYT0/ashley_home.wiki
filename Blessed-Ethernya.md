@@ -1,5 +1,5 @@
 # O que é uma Blessed Ethernya <img src="https://i.imgur.com/pfE0KKa.png?1" style="border:20px solid;border-radius:50px;" height="30" width="30">?
-_Uma Blessed Ethernya é uma pedra lendária que foi usada por muito tempo como cunho dos mais altos reis de todas as províncias de Sonard. Ao juntar 1.000 fragmentos você a obtêm ela._  
+_Uma Blessed Ethernya é uma pedra lendária que foi usada por muito tempo como cunho dos mais altos reis de todas as províncias de Sonard. Ao juntar 1.000 fragmentos você a obtêm-la._  
 ## Mas como eu consigo esses tais fragmentos de Blessed Ethernya ?
 _Existem 2 formas de adquirir os fragmentos:_  
 
