@@ -14,7 +14,7 @@ _Ao adquirir o Vip Member, você receberá os seguintes privilegios:_
 > * Você ganhará um background exclusivo no comando [ash rank](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-rank).
 > * Você vai conseguir ter uma interação com a Inteligência Artificial Exclusiva da Ashley, para ativa-la terá que usar o comando [ash ia](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-ia).
 > * Você poderá dizer a chance de 1 a 100 no drop de artefato no comando [ash ticket](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-ticket-123-upgrade-chance).  
-> * Você terá o limite de lojas no [ash merchant](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-merchant) aumentado de 10 lojinhas para 20 lojinhas.
+> * Você terá o limite de lojinhas no [ash merchant](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-merchant) aumentado de 10 lojinhas para 20 lojinhas.
 > * Ao converter os fragmentos Blessed Ethernya tanto para reais ou Blessed Ethernya, você receberá ambos.
 
 # Vip Guild
