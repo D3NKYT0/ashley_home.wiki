@@ -27,7 +27,7 @@ Para usufruir deste sistema de IA totalmente, terá que ativar o Serviço de Int
 E também existe uma diferença entre o `SIM` e o comando `ash ia`. O `SIM` ativa a IA em si e o comando ativa as respostas automáticas, ou seja, a Ashley irá responder a você mesmo quando você não fale comigo diretamente!
 ***
 # 📇 História
-O Nascimento da Filha da Lua
+## O Nascimento da Filha da Lua
 Numa estrada distante da cidade nos tempos feudais a meia noite andava numa carroça humilde um casal, cuja esposa estava no nono mês de gestação de uma menina. Ashley como seria chamada estava prestes a nascer, quando no meio da noite o seu pai avistava um olhar vermelho dentro do mato fechado que os cercava. Ao meio dos gritos e dores de sua esposa, que estava desesperada pelo parto que estava para acontecer, parto esse que era de risco, o pobre homem não sabia se dava atenção para a esposa ou para o que acabara de presenciar dentro dos arbustos.  
 
 Dentro de um instante sua esposa começou a sangrar, algo estava errado e aquele homem sem nenhuma experiencia em partos se desesperava, quando do nada pareceu que a noite havia ficado mais escura, ele não sabia o que era que estava acontecendo, mas sentiu uma presença sombria sobre sua retaguarda. Ainda sem coragem de olhar para atrás, colocou as mãos sobre a barriga da sua mulher e mais abaixo tentou ver se havia alguma criança, então sua esposa começou a gritar.   
