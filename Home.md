@@ -5,7 +5,7 @@
 ## ℹ [Sobre a Ashley](https://github.com/Ashley-Lab/ashley_home/wiki/Sobre)
 ## 📓 [Iniciando na Ashley](https://github.com/Ashley-Lab/ashley_home/wiki/Iniciando-na-Ashley)
 ## 👑 [Benefícios VIP](https://github.com/Ashley-Lab/ashley_home/wiki/Beneficios-VIP)
-## <img src="https://i.imgur.com/pfE0KKa.png?1" style="border:20px solid;border-radius:50px;" height="25" width="25">[Blessed Ethernya](https://github.com/Ashley-Lab/ashley_home/wiki/Blessed-Ethernya)
+## <img src="https://i.imgur.com/pfE0KKa.png?1" style="border:20px solid;border-radius:50px;" height="25" width="25"> [Blessed Ethernya](https://github.com/Ashley-Lab/ashley_home/wiki/Blessed-Ethernya)
 ## 🏰 [Lore](https://github.com/Ashley-Lab/ashley_home/wiki/Lore)
 ## 🌎 [Províncias](https://github.com/Ashley-Lab/ashley_home/wiki/Provincias)
 ## 📜 [Comandos da Ashley](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos)
