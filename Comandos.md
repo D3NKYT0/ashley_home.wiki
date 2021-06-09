@@ -529,7 +529,7 @@ _OBS: seu texto será analisado por um dos desenvolvedores por questões de segu
 
 ### 💎 `ash guild reward`
 Esse comando é usado para você resgatar uma quantia de Ethernyas do tesouro do servidor.
-> OBS: _Esse comando funciona no servidor oficial da Ashley, sem precisar estar cadastrado ou ser Vip._
+> OBS: _Esse comando funciona no servidor oficial da Ashley gratuitamente._
 
 ### 💎 `ash guild convert`
 Esse comando é usado para converter as Pedras (![ethernyagold]|![ethernyaroxa]|![ethernyasilver]) do tesouro para Ethernyas.
