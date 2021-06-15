@@ -1,5 +1,7 @@
 # ℹ **Sobre**
 A Ashley, é um bot de discord, projetado para máxima diversão possível de seus usuários, com sistemas de moderação, economia completa e um sistema completo de RPG.
+> Entre no [servidor oficial da Ashley](https://discord.gg/rYT6QrM) para ficar por dentro das novidades !  
+> Para adiciona-la no seu servidor, basta clicar [aqui](https://discord.com/oauth2/authorize?client_id=478977311266570242&scope=bot&permissions=8) (Administrador).
 
 # 📃 **Recursos**
 ⦂⦂ **Sistema de Moderação**
