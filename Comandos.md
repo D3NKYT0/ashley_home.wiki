@@ -528,6 +528,7 @@ Esse comando é usado para você ver o top usuários de uma determinada função
 * `top raid` - Top 20 dos usuários com maiores RAIDS do RPG.
 * `top fragment` - Top 20 dos usuários com mais FRAGMENTOS.
 * `top blessed` - Top 20 dos usuários com mais BLESSEDS.
+* `top event` - Top 20 das guildas com mais pontos de EVENTO.
 ***
 
 # 👑 Comandos VIP
