@@ -67,7 +67,8 @@ Esse comando é usado para você se teletransportar para certas áreas misticas 
 Esse comando é usado para você voltar as áreas normais no servidor da Ashley.
 
 ### 🎉 `ash event`
-Esse comando é usado para você verificar se está ocorrendo um evento.
+Esse comando é usado para você abrir um baú de evento.
+> _OBS: O báu de evento é dropado quando você usar qualquer comando da Ashley, enquanto estiver ocorrendo um evento._
 
 ### `ash lover`
 Esse comando vai te transformar em um lover da Ashley, sendo mencionado para quaisquer novidades da Ashley.
