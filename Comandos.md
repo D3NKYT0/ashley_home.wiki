@@ -6,7 +6,7 @@ A seguir está todos os comandos que a Ashley possui atualmente.
 * `[]`: São argumentos opcionais, não precisa ter obrigatoriamente.
 * `👑`: Precisa ter _Vip Member_ para funcionar.
 * `💎`: Precisa ter _Vip Guild_ para funcionar.
-* `🎉`: São comandos de evento, ou seja, precisa está ocorrendo um evento para eles funcionar.
+* `🎉`: São comandos de evento, ou seja, precisa está ocorrendo um evento para eles funcionarem.
 ***
 
 
