@@ -198,7 +198,7 @@ Esse comando é usado para abrir os presentes disponíveis no servidor.
 
 ### `ash pick`
 Esse comando é usado para pegar as figurinhas disponíveis no servidor.
-> OBS: Para ver as suas figurinhas, use o [ash sticker]().  
+> OBS: Para ver as suas figurinhas, use o [ash sticker](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-sticker-album).  
 
 ### `ash draw`
 Esse comando é usado para fazer o sorteio de algum membro no servidor.
@@ -222,7 +222,7 @@ Esse comando é usado para ver seu perfil na Ashley.
 
 ### `ash sticker [album]`
 Esse comando é usado para mostrar os álbuns de figurinha disponiveis.
-> _OBS: Para adquirir uma figurinha de um seguinte álbum, você terá que esperar dropar uma e pegar ela com o comando ash pick._
+> _OBS: Para adquirir uma figurinha de um seguinte álbum, você terá que esperar dropar uma e pegar ela com o comando [ash pick](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-pick)._
  
 ### `ash casar <menção|ID>`
 Esse comando é usado para você pedir alguém em casamento.
