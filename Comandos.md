@@ -6,6 +6,7 @@ A seguir está todos os comandos que a Ashley possui atualmente.
 * `[]`: São argumentos opcionais, não precisa ter obrigatoriamente.
 * `👑`: Precisa ter _Vip Member_ para funcionar.
 * `💎`: Precisa ter _Vip Guild_ para funcionar.
+* `🎉`: São comandos de evento, ou seja, precisa está ocorrendo um evento para eles funcionar.
 ***
 
 
@@ -64,6 +65,9 @@ Esse comando é usado para você se teletransportar para certas áreas misticas 
 
 ### `ash respawn`
 Esse comando é usado para você voltar as áreas normais no servidor da Ashley.
+
+### 🎉 `ash event`
+Esse comando é usado para você verificar se está ocorrendo um evento.
 
 ### `ash lover`
 Esse comando vai te transformar em um lover da Ashley, sendo mencionado para quaisquer novidades da Ashley.
@@ -192,11 +196,18 @@ Esse comando é usado para mostrar todas as informações sobre determinado carg
 ### `ash open`
 Esse comando é usado para abrir os presentes disponíveis no servidor.
 
+### `ash pick`
+Esse comando é usado para pegar as figurinhas disponíveis no servidor.
+> OBS: Para ver as suas figurinhas, use o [ash sticker]().  
+
 ### `ash draw`
 Esse comando é usado para fazer o sorteio de algum membro no servidor.
 
 ### `ash guild_verify`
 Esse comando é usado para verificar a data de registro do servidor na Ashley.
+
+### 🎉 `ash guild warehouse`
+Esse comando é usado para você enviar os itens de evento para a guilda.
 
 ### `ash guild`
 Esse comando é usado para mostrar todos os subcomandos de guild na Ashley.
@@ -209,6 +220,10 @@ Esse comando é usado para mostras as informações sobre um membro.
 ### `ash profile [menção|ID]`
 Esse comando é usado para ver seu perfil na Ashley.
 
+### `ash sticker [album]`
+Esse comando é usado para mostrar os álbuns de figurinha disponiveis.
+> _OBS: Para adquirir uma figurinha de um seguinte álbum, você terá que esperar dropar uma e pegar ela com o comando ash pick._
+ 
 ### `ash casar <menção|ID>`
 Esse comando é usado para você pedir alguém em casamento.
 
@@ -378,6 +393,9 @@ Esse comando é usado para você ver as receitas dos itens para criar.
 
 ### `ash craft <item>`
 Esse comando é usado para você criar itens. Para ver os itens disponíveis para criação, use o [ash recipe](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-recipe-page).
+
+### `ash wiki <item ou equipamento>`
+Esse comando é usado para você ver a descrição de um item ou equipamento.
 
 ### `ash shop`
 Esse comando é a lojinha da Ashley, compre itens e crafts que você ainda não conseguiu pegar em outros comandos.
