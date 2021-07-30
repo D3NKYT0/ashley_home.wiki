@@ -8,6 +8,11 @@ A Ashley, é um bot de discord, projetado para máxima diversão possível de se
 * Comandos como: ban, kick, slowmode e delete.
 * Sistema de Logs.
 
+## ⦂⦂ **Utilidades**
+* Comandos como: userinfo, avatar, serverinfo e muitos outros.
+* Vários comandos para facilitar o seu dia a dia no discord.
+
+
 ## ⦂⦂ **Sistema de Economia**
 * Comandos como: pay, daily, carteira e muitos outros.
 * E com o ash adfly, você pode juntar fragmentos para trocar até por um vip !
