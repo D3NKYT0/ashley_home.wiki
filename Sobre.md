@@ -4,15 +4,15 @@ A Ashley, é um bot de discord, projetado para máxima diversão possível de se
 > Para adiciona-la no seu servidor, basta clicar [aqui](https://discord.com/oauth2/authorize?client_id=478977311266570242&scope=bot&permissions=8) (Administrador).
 
 # 📃 **Recursos**
-⦂⦂ **Sistema de Moderação**
+## ⦂⦂ **Sistema de Moderação**
 * Comandos como: ban, kick, slowmode e delete.
 * Sistema de Logs.
 
-⦂⦂ **Sistema de Economia**
+## ⦂⦂ **Sistema de Economia**
 * Comandos como: pay, daily, carteira e muitos outros.
 * E com o ash adfly, você pode juntar fragmentos para trocar até por um vip !
 
-⦂⦂ **Sistema de RPG**
+## ⦂⦂ **Sistema de RPG**
 * Batalhe contra monstros muito fortes.
 * Crie armaduras que te ajudarão em aventuras e batalhas.
 * Encante seus equipamentos.
