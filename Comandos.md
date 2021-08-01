@@ -67,7 +67,8 @@ Esse comando é usado para você se teletransportar para certas áreas misticas 
 Esse comando é usado para você voltar as áreas normais no servidor da Ashley.
 
 ### `ash vote`
-Esse comando é usado para você votar na ashley.
+Esse comando é usado para você votar na ashley.   
+> _OBS: Ao votar na Ashley, você ganha vote coins que podem ser trocado por itens._
 
 ### 🎉 `ash event`
 Esse comando é usado para você abrir um baú de evento.
