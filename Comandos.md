@@ -61,7 +61,8 @@ Esse comando é usado para você cadastrar o seu servidor na Ashley.
 Esse comando é usado para verificar se você é um humano.
 
 ### `ash teleport`
-Esse comando é usado para você se teletransportar para certas áreas misticas no servidor da Ashley.
+Esse comando é usado para você se teletransportar para certas áreas misticas no servidor da Ashley.   
+_OBS: Você precisará de um Teleport Scroll para se teleportar !_
 
 ### `ash respawn`
 Esse comando é usado para você voltar as áreas normais no servidor da Ashley.
