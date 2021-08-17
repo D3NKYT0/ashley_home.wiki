@@ -461,7 +461,7 @@ Esse comando é usado para você criar encantamentos para os seus equipamentos.
 ### `ash joia`
 Esse comando é usado para você criar joias para você equipar em seu personagem.
 
-### `ash derreter`
+### `ash melted`
 Esse comando é usado para você derreter artefatos repetidos para criar 2 Melted Artefacts
 > Os artefatos são conseguidos com o comando [ash rifa](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-ticket-123-upgrade-chance)
 
@@ -471,7 +471,7 @@ Esse comando é usado para você vender seus itens para a Ashley.
 ### `ash trade <menção|ID> <Quantidade> <item>`
 Esse comando é usado para a troca de itens com alguém da sua escolha.
 
-### `ash melted <item selado>`
+### `ash liberar <item selado>`
 Esse comando é usado para tirar o selamento de itens.
 > Os itens principais que precisam para tirar o selamento são: 1 Melted Artifact ([ash derreter](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-derreter)) e 2 Stones unsealed. ([ash stone](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-stone-123))
 
