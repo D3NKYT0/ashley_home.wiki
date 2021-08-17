@@ -201,6 +201,9 @@ Esse comando é usado para mostrar todas as informações sobre determinado carg
 ### `ash open`
 Esse comando é usado para abrir os presentes disponíveis no servidor.
 
+### `ash moon`
+Esse comando é usado para pegar as moon bags disponíveis no servidor.
+
 ### `ash pick`
 Esse comando é usado para pegar as figurinhas disponíveis no servidor.
 > OBS: Para ver as suas figurinhas, use o [ash sticker](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-sticker-album).  
