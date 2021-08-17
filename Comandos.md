@@ -285,9 +285,14 @@ As moedas são:
 > _OBS VIP: Ao converter os fragmentos de Blessed Ethernya, tanto para reais ou Blessed Ethernya, você receberá ambos._
 
 ### `ash shopping`
-Esse comando é usado para você ver os itens na loja com Blessed Ethernyas.
+Esse comando é usado para você ver os itens disponíveis para compra na loja com Blessed Ethernyas.
 * Para você poder comprar, você teria que usar `ash shopping <quantidade> <item>`.
 * Para você ir para uma certa página da loja, você teria que usar `ash shopping <page>`.
+
+### `ash shop_vote`
+Esse comando é usado para você ver os itens disponíveis para compra na loja com Vote Coins.
+* Para você poder comprar, você teria que usar `ash shop_vote <quantidade> <item>`.
+* Para você ir para uma certa página da loja, você teria que usar `ash shop_vote <page>`.
 
 ### `ash daily`
 Esse comando é usado para mostrar todos os subcomandos do daily.
