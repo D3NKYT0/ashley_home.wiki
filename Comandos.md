@@ -362,7 +362,7 @@ Esse comando é usado para você ativar/desativar imagens e gifs do ash batalha.
 
 ### `ash wave [extra]`
 Esse comando é usado para você batalhar com vários monstros poderosos, um após o outro. Eai, será que aguenta ?   
-O parâmetro extra é para você ativar o modo wave especial. Exemplo: `ash wave e` ou `ash wave especial`   
+O parâmetro extra é para você ativar o modo wave especial, mas para isso você precisará de um Pass Royal. Exemplo: `ash wave e` ou `ash wave especial`   
 > _OBS: Para usar o `ash wave`, você precisa ter level 26 para cima, para verificar seu level é só usar o comando [ash skill](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-skill-men%C3%A7%C3%A3o)._
 
 ### `ash pvp`
