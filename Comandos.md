@@ -18,7 +18,7 @@ Esse comando bloqueia a Ashley de usar comandos em determinados canais, usando o
 ### `ash config <função>`
 Esse comando configura alguma das funções da Ashley. Lista de funções:
 * `action_log`: O ActionLog serve para você verificar tudo o que ocorre no seu servidor através de um canal de registro de ações.
-* `member_count`: O Member Count é um recurso que edita o tópico de um canal para a contagem de membros. Exemplo: ![Contador](https://i.imgur.com/JDWByF9.png)
+* `member_count`: O Member Count é um recurso que edita o tópico de um canal para a contagem de membros. Exemplo: ![Contador](https://i.imgur.com/vTML26Z.png)
 * `join_member`: O Join Member é um recurso registra em um canal a entrada de novos membros, quando ele entrou e entre outras coisas.
 * `remove_member`: O Remove Member é um recurso registra em um canal a saída de membros, quando ele saiu e entre outras coisas.
 * `draw_member`: O Sorteio de Membros serve para escolher um dos seus membros para receber prêmios da Ashley, todo aqueles registrados em nossos sistemas vão ter muitas regalias. _OBS: essa função apenas entrará em vigor em servidores com 50 ou mais membros e 10 ou mais membros cadastrados na Ashley._
