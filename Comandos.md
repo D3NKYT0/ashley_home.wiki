@@ -201,6 +201,9 @@ Esse comando é usado para mostrar todas as informações sobre determinado carg
 ### `ash open`
 Esse comando é usado para abrir os presentes disponíveis no servidor.
 
+### `ash gift <gift>`
+Esse comando é usado para pegar os prêmios do gift card liberado pelo ash open. 
+
 ### `ash moon`
 Esse comando é usado para pegar as moon bags disponíveis no servidor.
 
