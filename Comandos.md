@@ -484,7 +484,7 @@ Esse comando é usado para você vender seus itens para a Ashley.
 ### `ash trade <menção|ID> <Quantidade> <item>`
 Esse comando é usado para a troca de itens com alguém da sua escolha.
 
-### `ash liberar <item selado>`
+### `ash unsealed <item selado>`
 Esse comando é usado para tirar o selamento de itens.
 > Os itens principais que precisam para tirar o selamento são: 1 Melted Artifact ([ash derreter](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-derreter)) e 2 Stones unsealed. ([ash stone](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-stone-123))
 
@@ -496,7 +496,7 @@ Esse comando é usado para você minerar pedras preciosas.
 Esse comando é usado para você fundir seus itens.
 > Você precisa de 3 itens do mesmo para conseguir fundir.
 
-### `ash converter <item>`
+### `ash convert <item>`
 Esse comando é usado para converter um item selado para outro.
 
 ### `ash merchant`
@@ -514,7 +514,7 @@ Esse comando é usado para você comprar um item de alguma lojinha no [ash merch
 ### `ash mr <id da lojinha>`
 Esse comando é usado para você remover um item da sua lojinha no [ash merchant](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-merchant)
 
-### `ash identificar`
+### `ash identifier`
 Esse comando é usado para você identificar uma ?-bollash.
 ***
 
