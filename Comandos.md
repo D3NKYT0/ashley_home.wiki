@@ -261,6 +261,9 @@ Esse comando é usado para mostrar suas skins de personagens disponiveis.
 ### `ash divorcio <menção|ID>`
 Esse comando é usado para você pedir a pessoa com quem está casada em divórcio.
 
+### `ash love <Parceiro>`
+Esse comando é usado para você amar o seu parceiro(a).
+
 ### `ash transfer`
 Esse comando é usado para transferir sua conta na Ashley para outro servidor.
 
