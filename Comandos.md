@@ -327,6 +327,12 @@ Esse comando é usado para você tirar a sorte para conseguir a `stone unsealed`
 * 2 - 150 Ethernyas Roxas ![ethernyaroxa]
 * 3 - 50 Ethernyas Pretas ![ethernyasilver]
 
+### `ash lucky <1|2|3>`
+Esse comando é usado para você tirar a sorte para conseguir itens misteriosos.
+* 1 - 2000 Ethernyas Amarelas ![ethernyagold]
+* 2 - 300 Ethernyas Roxas ![ethernyaroxa]
+* 3 - 100 Ethernyas Pretas ![ethernyasilver]
+
 ### `ash bollash <1|2|3>`
 Esse comando é usado para você tirar a sorte para conseguir uma bollash.
 * 1 - Ethernya Amarelas ![ethernyagold]
