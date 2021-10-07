@@ -242,6 +242,13 @@ Esse comando é usado para você pedir alguém em casamento.
 ### `ash status`
 Esse comando é usado para mostrar seus status atuais, numa visão geral da Ashley.
 
+### `ash genre` 
+Esse comando é usado para trocar o gênero do seu personagem na Ashley.
+
+### `ash skins [skin]` 
+Esse comando é usado para mostrar suas skins de personagens disponiveis.  
+> A skin é a que aparece no `ash equip`.
+
 ### `ash divorcio <menção|ID>`
 Esse comando é usado para você pedir a pessoa com quem está casada em divórcio.
 
