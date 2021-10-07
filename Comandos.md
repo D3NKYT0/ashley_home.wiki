@@ -208,6 +208,15 @@ Esse comando é usado para pegar os prêmios do gift card liberado pelo ash open
 ### `ash moon`
 Esse comando é usado para pegar as moon bags disponíveis no servidor.
 
+### `ash moon open`
+Esse comando é usado para abrir as moon bags disponíveis no servidor.
+
+### `ash moon phase`
+Esse comando é usado para verificar qual é a fase atual da lua.
+
+### `ash moon check` 
+Esse comando é usado para verificar quais itens podem ser dropados na atual fase da lua.
+
 ### `ash pick`
 Esse comando é usado para pegar as figurinhas disponíveis no servidor.
 > OBS: Para ver as suas figurinhas, use o [ash sticker](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-sticker-album).  
