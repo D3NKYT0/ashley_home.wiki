@@ -468,15 +468,27 @@ _Notas_
 
 > Para jogadores vips, podem abrir até 20 box ao mesmo tempo !
 
-### `ash criar`
+### `ash create [Tipo de Encantamento]`
 Esse comando é usado para você criar encantamentos para os seus equipamentos.
 
-### `ash joia`
+_Notas_
+> Os tipos de encantamento que você pode criar é: armor e enchant. O tipo _armor_ é para você criar encantamentos para armaduras e o tipo _enchant_ é para armas.   
+> Caso você não escolha o tipo, o encantamento poderá vir armor e enchant aleatoriamente. 
+
+### `ash jewel`
 Esse comando é usado para você criar joias para você equipar em seu personagem.
 
 ### `ash melted`
 Esse comando é usado para você derreter artefatos repetidos para criar 2 Melted Artefacts
 > Os artefatos são conseguidos com o comando [ash rifa](https://github.com/Ashley-Lab/ashley_home/wiki/Comandos#ash-ticket-123-upgrade-chance)
+
+### `ash broken <Equipamento>`
+Esse comando é usado para você quebrar equipamentos para ganhar fragmentos e essência deles.
+
+### `ash fragrance <Essence>`
+Esse comando é usado para você trocar as essências para alguma jewel referente a classe dela.
+
+
 
 ### `ash sell <Quantidade> <item>`
 Esse comando é usado para você vender seus itens para a Ashley.
@@ -516,6 +528,26 @@ Esse comando é usado para você remover um item da sua lojinha no [ash merchant
 
 ### `ash identifier`
 Esse comando é usado para você identificar uma ?-bollash.
+
+### `ash quest`
+Esse comando é usado para você ver as quests disponíveis.    
+![Quests](https://i.imgur.com/p5xEe49.png)
+
+_Notas_
+> Para pegar alguma quest, basta usar `ash quest <Número>`.   
+> Exemplo: `ash quest one`.
+
+
+### `ash completed`
+Esse comando é usado para verificar se você tem alguma quest já completada.
+
+### `ash read`
+Esse comando é usado para ler algum grimório.   
+![Read](https://i.imgur.com/9ZP3wBz.png)
+
+_Notas_
+> Para ler algum grimório, basta usar `ash read <Grimorio>`.    
+> Exemplo: `ash read aungen`
 ***
 
 # ℹ️ Comandos Utility
