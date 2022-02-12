@@ -29,4 +29,4 @@ Quando uma guilda (o "Servidor") ou um usuário interaje com a Ashley (o "Bot"),
 * B) **Dados de servidor**: Os dados de servidor podem ser incluidos, mas não se limitam, como: ID de servidor, nome do servidor e foto do servidor. O uso desses dados podem ser utilizados, mas não se limita, a identificar o servidor em comandos como "serverinfo", "profile" e entre outros. **Nenhum desses dados serão compartilhados com terceiros**.
 
 ## Direitos do usuário
-o USUÁRIO(A) poderá, a qualquer momento, solicitar a exclusão de seus dados pessoais, a qualquer momento, acesso a seus dados pessoais, a alteração de seus dados pessoais ou a solicitação de informações adicionais. Para isso, o USUÁRIO(A) deverá encontrar em contato com um dos desenvolvedores ou no e-mail: Danielamaral.f@hotmail.com
+o USUÁRIO(A) poderá, a qualquer momento, solicitar a exclusão de seus dados pessoais, acesso a seus dados pessoais, a alteração de seus dados pessoais ou a solicitação de informações adicionais. Para isso, o USUÁRIO(A) deverá encontrar em contato com um dos desenvolvedores ou no e-mail: Danielamaral.f@hotmail.com
