@@ -3,6 +3,7 @@
 <img align="right" src="https://i.imgur.com/ca7W1xt.gif" style="border:20px solid;border-radius:50px;" height="200" width="200">
 
 ## ℹ [Sobre a Ashley](https://github.com/Ashley-Lab/ashley_home/wiki/Sobre)
+## 📄 [Política de Privacidade](https://github.com/D3NKYT0/ashley_home/wiki/Pol%C3%ADtica-de-Privacidade)
 ## 📓 [Iniciando na Ashley](https://github.com/Ashley-Lab/ashley_home/wiki/Iniciando-na-Ashley)
 ## 👑 [Benefícios VIP](https://github.com/Ashley-Lab/ashley_home/wiki/Beneficios-VIP)
 ## <img src="https://i.imgur.com/pfE0KKa.png?1" style="border:20px solid;border-radius:50px;" height="25" width="25"> [Blessed Ethernya](https://github.com/Ashley-Lab/ashley_home/wiki/Blessed-Ethernya)
